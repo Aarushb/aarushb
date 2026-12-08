@@ -51,7 +51,9 @@ Above all else, I consider it my mission to do my part to "leave the world bette
 
 ## GitHub Stats
 
+<!-- stats:start -->
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aarushb&show_icons=true&theme=github_dark&hide_border=true" alt="Aarush's GitHub statistics" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarushb&layout=compact&theme=github_dark&hide_border=true" alt="Aarush's most used languages" width="48%" />
+  <img src="assets/stats.svg" alt="Aarush&#x27;s GitHub stats. Contributions in the last year: 5,291. Stars earned: 21. Public pull requests: 29. Public issues: 27. Public repos contributed to: 15." width="48%" />
+  <img src="assets/languages.svg" alt="Most used languages in public repositories: Python 27.2%, Rust 26.9%, C++ 16.4%, TypeScript 15.5%, JavaScript 7.5%, Go Template 2.8%." width="48%" />
 </p>
+<!-- stats:end -->
