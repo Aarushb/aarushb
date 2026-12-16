@@ -53,7 +53,7 @@ Above all else, I consider it my mission to do my part to "leave the world bette
 
 <!-- stats:start -->
 <p align="left">
-  <img src="assets/stats.svg" alt="Aarush&#x27;s GitHub stats. Contributions in the last year: 5,284. Stars earned: 21. Public pull requests: 31. Public issues: 27. Public repos contributed to: 16." width="48%" />
-  <img src="assets/languages.svg" alt="Most used languages in public repositories: Python 27.4%, Rust 27.4%, C++ 16.0%, TypeScript 15.2%, JavaScript 7.3%, Go Template 2.8%." width="48%" />
+  <img src="assets/stats.svg" alt="Aarush&#x27;s GitHub stats. Contributions in the last year: 5,385. Stars earned: 21. Public pull requests: 31. Public issues: 27. Public repos contributed to: 16." width="48%" />
+  <img src="assets/languages.svg" alt="Most used languages in public repositories: Rust 30.8%, Python 26.8%, C++ 14.3%, TypeScript 13.6%, JavaScript 6.6%, Go Template 2.5%." width="48%" />
 </p>
 <!-- stats:end -->

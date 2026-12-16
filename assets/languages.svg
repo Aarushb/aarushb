@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="195" viewBox="0 0 420 195" role="img" aria-label="Most used languages" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
 <rect width="420" height="195" rx="6" fill="#0d1117"/>
 <text x="24" y="34" font-size="18" font-weight="600" fill="#58a6ff">Most used languages</text>
-<rect x="24.00" y="52" width="106.05" height="10" fill="#3572A5"/>
-<rect x="130.05" y="52" width="106.04" height="10" fill="#dea584"/>
-<rect x="236.10" y="52" width="62.09" height="10" fill="#f34b7d"/>
-<rect x="298.19" y="52" width="58.73" height="10" fill="#3178c6"/>
-<rect x="356.92" y="52" width="28.40" height="10" fill="#f1e05a"/>
-<rect x="385.32" y="52" width="10.68" height="10" fill="#00ADD8"/>
-<circle cx="29" cy="88" r="5" fill="#3572A5"/>
-<text x="42" y="92" font-size="13" fill="#c9d1d9">Python 27.4%</text>
-<circle cx="219" cy="88" r="5" fill="#dea584"/>
-<text x="232" y="92" font-size="13" fill="#c9d1d9">Rust 27.4%</text>
+<rect x="24.00" y="52" width="121.22" height="10" fill="#dea584"/>
+<rect x="145.22" y="52" width="105.43" height="10" fill="#3572A5"/>
+<rect x="250.64" y="52" width="56.44" height="10" fill="#f34b7d"/>
+<rect x="307.09" y="52" width="53.39" height="10" fill="#3178c6"/>
+<rect x="360.47" y="52" width="25.82" height="10" fill="#f1e05a"/>
+<rect x="386.29" y="52" width="9.71" height="10" fill="#00ADD8"/>
+<circle cx="29" cy="88" r="5" fill="#dea584"/>
+<text x="42" y="92" font-size="13" fill="#c9d1d9">Rust 30.8%</text>
+<circle cx="219" cy="88" r="5" fill="#3572A5"/>
+<text x="232" y="92" font-size="13" fill="#c9d1d9">Python 26.8%</text>
 <circle cx="29" cy="114" r="5" fill="#f34b7d"/>
-<text x="42" y="118" font-size="13" fill="#c9d1d9">C++ 16.0%</text>
+<text x="42" y="118" font-size="13" fill="#c9d1d9">C++ 14.3%</text>
 <circle cx="219" cy="114" r="5" fill="#3178c6"/>
-<text x="232" y="118" font-size="13" fill="#c9d1d9">TypeScript 15.2%</text>
+<text x="232" y="118" font-size="13" fill="#c9d1d9">TypeScript 13.6%</text>
 <circle cx="29" cy="140" r="5" fill="#f1e05a"/>
-<text x="42" y="144" font-size="13" fill="#c9d1d9">JavaScript 7.3%</text>
+<text x="42" y="144" font-size="13" fill="#c9d1d9">JavaScript 6.6%</text>
 <circle cx="219" cy="140" r="5" fill="#00ADD8"/>
-<text x="232" y="144" font-size="13" fill="#c9d1d9">Go Template 2.8%</text>
+<text x="232" y="144" font-size="13" fill="#c9d1d9">Go Template 2.5%</text>
 </svg>
